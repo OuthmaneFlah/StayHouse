@@ -13,7 +13,7 @@ class DatabaseSeeder extends Seeder
             ['email' => 'outhmane@gmail.com'],
             [
                 'name' => 'outhmane',
-                'password' => bcrypt('password123'),
+                'password' => bcrypt('11111111'),
                 'role' => 'admin',
             ]
         );
