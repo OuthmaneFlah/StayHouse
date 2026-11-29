@@ -29,19 +29,25 @@ export default function Navbar() {
     <header className="sticky top-0 z-40 border-b border-[#7C4A2D]/15 bg-[#F6F4EF]/85 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link
-          to="/"
-          className="group flex items-center gap-2.5 text-stone-900 transition-opacity duration-200 hover:opacity-85"
-        >
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#1B4332] text-[#F6F4EF] shadow-xs transition-all duration-200 group-hover:bg-[#143628] group-hover:scale-[1.03]">
-            <Building2 className="h-5 w-5" />
-          </span>
-          <span className="text-lg font-semibold tracking-tight text-stone-900">
-            StayHaus
-          </span>
-          <span className="hidden rounded-full border border-[#7C4A2D]/25 bg-[#7C4A2D]/10 px-2 py-0.5 text-[11px] font-medium text-[#6B3F25] sm:inline-block">
-            DE
-          </span>
-        </Link>
+  to="/"
+  className="group flex items-center gap-2.5 text-stone-900 transition-opacity duration-200 hover:opacity-85"
+>
+  <span className="flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl bg-[#1B4332] shadow-xs transition-all duration-200 group-hover:bg-[#143628] group-hover:scale-[1.03]">
+    <img
+      src="https://www.freestock.com/450/freestock_565677370.jpg"
+      alt="StayHaus Logo"
+      className="h-full w-full object-contain"
+    />
+  </span>
+
+  <span className="text-lg font-semibold tracking-tight text-stone-900">
+    StayHaus
+  </span>
+
+  <span className="hidden rounded-full border border-[#7C4A2D]/25 bg-[#7C4A2D]/10 px-2 py-0.5 text-[11px] font-medium text-[#6B3F25] sm:inline-block">
+    DE
+  </span>
+</Link>
 
         <nav className="flex items-center gap-6">
           <NavLink to="/" className={navLinkClass} end>
