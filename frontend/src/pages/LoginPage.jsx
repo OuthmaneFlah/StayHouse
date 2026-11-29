@@ -65,7 +65,7 @@ export default function LoginPage() {
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="name@example.com"
+              placeholder="name@gmail.com"
               className="mt-1.5 w-full rounded-xl border border-[#7C4A2D]/20 bg-[#F6F4EF]/85 px-3.5 py-2.5 text-sm text-stone-900 transition-colors duration-200 hover:border-[#1B4332]/35 focus:border-[#1B4332] focus:bg-white focus:outline-none"
             />
           </div>
